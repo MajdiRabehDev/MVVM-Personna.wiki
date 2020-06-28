@@ -1,1 +1,1 @@
-Welcome to the MVVM-Personna wiki!
+Loads list of users using restful API.
